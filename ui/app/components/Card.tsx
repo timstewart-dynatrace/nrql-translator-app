@@ -3,8 +3,8 @@ import BoxShadows from "@dynatrace/strato-design-tokens/box-shadows";
 import Colors from "@dynatrace/strato-design-tokens/colors";
 import { Flex } from "@dynatrace/strato-components/layouts";
 import { Link } from "@dynatrace/strato-components/typography";
-import { Link as RouterLink } from "react-router-dom";
 import React from "react";
+import { Link as RouterLink } from "react-router-dom";
 
 type CardProps = {
   /** Absolute or relative link for the Card */

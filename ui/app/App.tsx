@@ -1,5 +1,5 @@
-import { Page } from "@dynatrace/strato-components-preview/layouts";
 import React from "react";
+import { Page } from "@dynatrace/strato-components-preview/layouts";
 import { Route, Routes } from "react-router-dom";
 import { Header } from "./components/Header";
 import { Translator } from "./pages/Translator";

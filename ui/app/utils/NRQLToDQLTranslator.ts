@@ -5,8 +5,8 @@
  * Replaces the previous 2,197-line duplicated translator.
  */
 
-import { NRQLCompiler } from '@timstewart-dynatrace/nrql-engine';
-import type { CompileResult } from '@timstewart-dynatrace/nrql-engine';
+import { NRQLCompiler } from '@timstewart-dynatrace/nrql-engine/compiler';
+import type { CompileResult } from '@timstewart-dynatrace/nrql-engine/compiler';
 import type { TranslationResult, TranslationNotes } from './types';
 
 export class NRQLToDQLTranslator {
