@@ -1,0 +1,35 @@
+{
+  "projectName": "NRQL Translator App",
+  "projectType": "dynatrace-app",
+  "version": "1.1.0",
+  "description": "Dynatrace App for interactive NRQL to DQL translation",
+  "appId": "my.nrql.translator",
+
+  "repository": {
+    "owner": "timstewart-dynatrace",
+    "name": "nrql-translator-app",
+    "url": "https://github.com/timstewart-dynatrace/nrql-translator-app"
+  },
+
+  "standards": {
+    "semanticVersioning": true,
+    "branchingStrategy": "feature/fix",
+    "requiresDocumentation": true,
+    "requiresTests": true,
+    "requiresChangeLog": true
+  },
+
+  "minimumCodeQuality": {
+    "typeHints": true,
+    "linting": "eslint",
+    "typeChecker": "typescript-strict"
+  },
+
+  "versionLocations": [
+    "app.config.json",
+    "ui/app/pages/Translator.tsx (APP_VERSION)",
+    ".claude/CLAUDE.md"
+  ],
+
+  "customInstructions": "When a task is complete, perform the 'Reflection Protocol': 1. Update MEMORY.md with non-obvious quirks. 2. Log design decisions to DECISIONS.md. 3. Do automatically before summarizing."
+}
